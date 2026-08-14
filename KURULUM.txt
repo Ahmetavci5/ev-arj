@@ -1,0 +1,26 @@
+ELEKTRİKLİ ARAÇ ASİSTANI — telefona kurulum
+
+EN KOLAY YOL (önerilen): netlify.com/drop
+1. Telefonda ya da bilgisayarda  app.netlify.com/drop  adresini aç.
+2. Bu klasörün TAMAMINI (içindeki dosyalarla birlikte) sayfaya sürükle.
+3. Birkaç saniye sonra sana  https://...netlify.app  gibi bir adres verir.
+4. O adresi telefonun tarayıcısında aç.
+5. Android/Chrome:  ⋮  →  "Uygulamayı yükle" / "Ana ekrana ekle"
+   iPhone/Safari:   Paylaş  →  "Ana Ekrana Ekle"
+6. Artık ana ekranda kendi ikonu var, tam ekran açılıyor, internetsiz çalışıyor,
+   konum izni de sorulabiliyor.
+
+HIZLI DENEME (kurulumsuz)
+index.html dosyasını telefona kopyalayıp tarayıcıda aç.
+Bu şekilde uygulama çalışır ama konum özelliği çalışmaz
+(tarayıcılar dosyadan açılan sayfalara konum izni vermez).
+
+DOSYALAR
+index.html                uygulamanın tamamı
+manifest.webmanifest      ana ekrana eklenince kullanılacak ad ve ikon bilgisi
+sw.js                     çevrimdışı çalışma
+icon-*.png                uygulama ikonları
+
+GÜNCELLEME
+index.html'i değiştirdiğinde sw.js içindeki SURUM değerini de artır
+(ör. "ev-asistan-v1" -> "ev-asistan-v2"). Yoksa telefon eski sürümü gösterir.
